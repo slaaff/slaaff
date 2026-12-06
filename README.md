@@ -90,8 +90,8 @@
 <details>
   <summary><h3>📊 Minhas estatísticas</h3></summary>
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=slaaff&show_icons=true&theme=dracula" alt="Estatísticas do GitHub" width="50%"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slaaff&layout=compact&theme=dracula" alt="Linguagens mais usadas" width="40%"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=slaaff&show_icons=true&title_color=2fd3e9&text_color=ffffff&icon_color=2fd3e9&bg_color=07090e&border_color=2fd3e9" alt="Estatísticas do GitHub" width="50%"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slaaff&layout=compact&title_color=2fd3e9&text_color=ffffff&bg_color=07090e&border_color=2fd3e9" alt="Linguagens mais usadas" width="40%"/>
   </p>
 </details>
 
@@ -99,5 +99,4 @@
 
 <div align="center">
   <h4>⭐ Fica à vontade pra explorar meus projetos!</h4>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slaaff&theme=dracula" alt="Resumo do Perfil"/>
 </div>
