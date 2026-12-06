@@ -42,7 +42,7 @@
 <details>
   <summary><h3>🚀 Projetos</h3></summary>
   <p align="center">
-    <a href="https://github.com/slaaff/bot"><b>whatsapp-bot</b></a> — Bot multiuso de WhatsApp: música, download, figurinhas e grupos.<br/>
+    <a href="https://github.com/slaaff/whatsapp-bot"><b>whatsapp-bot</b></a> — Bot multiuso de WhatsApp: música, download, figurinhas e grupos.<br/>
     <a href="https://github.com/slaaff/status-bot"><b>status-bot</b></a> — Bot de status do WhatsApp: curte e visualiza stories.<br/>
     <a href="https://musica.jvsg.eu.org"><b>Baixar Música</b></a> — Baixa música e vídeo do YouTube e Spotify.<br/>
     <a href="https://www.jvsg.eu.org"><b>Portfólio</b></a> — Meu portfólio.<br/>
